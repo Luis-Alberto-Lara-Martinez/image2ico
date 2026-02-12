@@ -1,5 +1,7 @@
 # Conversor de imagenes a ICO
 
+[Descargar ejecutable (.exe)](https://github.com/Luis-Alberto-Lara-Martinez/image2ico/raw/main/image2ico.exe)
+
 ## Propósito
 Este script de Python convierte imagenes a formato ICO (archivo de icono), que es ampliamente utilizado en aplicaciones de escritorio y sitios web.
 
